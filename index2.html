@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <!-- end-point 
+          sm - small - infinity 
+          md - medium min(768px) - infinity
+          lg - large min(1024px) -infinity
+          xl - extra large 
+          xxl - extral extra large  -->
+
+  <body class="relative px-20 lg:px-0">
+    <!-- fot the nav bar  -->
+    <header
+      class="fixed w-full left-0 top-0 shadow-lg h-40 px-16 lg:py-5 bg-white z-20 flex items-center"
+    >
+      <!-- div is holding the leftside  and buttons  -->
+      <div class="w-[1250px] mx-auto flex justify-between items-center">
+        <!-- div is holding the logo and nav items  -->
+        <div class="flex gap-8 items-center">
+          <!-- logo  -->
+          <a href="/index.html" class="">
+            <img
+              src="/images/logo.svg"
+              alt="logo"
+              class="w-130 md:w-80 lg:w-auto"
+            />
+          </a>
+
+          <!-- nav items  -->
+          <nav class="hidden lg:inline-block font-semibold space-x-6">
+            <span>Save</span>
+            <span>Invest</span>
+            <span>Stories</span>
+            <span>FAQs</span>
+            <span>Resoures</span>
+          </nav>
+        </div>
+
+        <div class="hidden lg:inline-block space-x-2 font-semibold">
+          <button class="p-3 px-6 bg-black text-white rounded-xl">
+            Create free account
+          </button>
+          <button class="border p-3 px-6 rounded-xl">Sign in</button>
+        </div>
+      </div>
+
+      <!-- mobile  -->
+      <div class="lg:hidden"><i class="fa-solid fa-bars text-8xl"></i></div>
+    </header>
+
+    <!-- hero section  -->
+    <div class="w-full lg:mt-30 mt-50">
+      <!-- div serves as a container  -->
+      <div class="w-[1250px] mx-auto">
+        <!-- this div holds the hero text  -->
+        <div class="flex flex-col lg:flex-row gap-10">
+          <h1
+            class="text text-[150px] tracking-tighter md:text-[100px] lg:tracking-normal lg:text-left font-black text-center w-full lg:text-6xl lg:font-bold lg:w-2/3"
+          >
+            The better way
+            <div class="inline">
+              <img
+                src="/images/round-ani.svg"
+                class="inline lg:w-10 -ms-2 animate-spin mb-8 md:w-20 w-30"
+                alt=""
+              />
+            </div>
+            to save and invest
+          </h1>
+
+          <div class="space-y-5 w-full lg:w-1/3">
+            <p
+              class="text-5xl lg:text-base lg:leading-normal text-center leading-18"
+            >
+              Piggyvest helps over 6 million customers achieve their financial
+              goals by helping them save and invest with ease.
+            </p>
+            <!-- div for the hero button  -->
+            <div
+              class="flex w-full mt-20 lg:mt-10 lg:w-auto justify-center gap-10 lg:gap-5 font-semibold"
+            >
+              <button
+                class="bg-blue-800 text-white p-12 px-15 lg:p-3 lg:px-6 flex justify-center items-center rounded-xl gap-2 shadow"
+              >
+                <img
+                  src="/images/whiteAppleLogo.svg"
+                  alt=""
+                  class="w-15 lg:w-5"
+                />
+                <span class="text-5xl lg:text-sm text-nowrap"
+                  >Get on Iphone</span
+                >
+              </button>
+              <button
+                class="bg-white flex justify-center p-12 px-15 items-center rounded-xl gap-2 shadow lg:p-3 lg:px-6"
+              >
+                <img src="/images/google-icon.svg" alt="" class="w-18 lg:w-5" />
+                <span class="text-5xl lg:text-sm text-nowrap"
+                  >Get on Android</span
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- hero image  -->
+        <div class="relative mt-40 lg:mt-20">
+          <img
+            src="/images/headerBGhome-9c6bf21c25fa09992d4dffc8395557b0.avif"
+            alt=""
+            class="rounded-4xl"
+          />
+
+          <img
+            src="/images/cardOne.png"
+            alt=""
+            class="absolute w-120 top-[50%] -left-38"
+          />
+          <img
+            src="/images/cardTwo.png"
+            alt=""
+            class="absolute w-120 top-[30%] -right-38"
+          />
+          <img
+            src="/images/CardThree.png"
+            alt=""
+            class="absolute w-120 top-[65%] right-[50%] translate-x-[50%]"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,85 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>PiggyVest</title>
-</head>
-<body class="relative ">
-    <header class="fixed w-full left-0 top-0 shadow-lg">
-        <div class="w-[1250px] mx-auto flex justify-between items-center">
-            <div class="flex gap-8 items-center">
-                <a href="/index.html" class="">
-                    <img src="Images/logo.svg" alt="logo" class="">
-                </a>
-
-                <nav class="font-semibold space-x-6">
-                    <span class="">
-                        Save
-                    </span>
-                    <span class="">
-                        Invest
-                    </span>
-                    <span class="">
-                        Stories
-                    </span>
-                    <span class="">
-                        FAQs
-                    </span>
-                    <span class="">
-                        Resources
-                    </span>
-                </nav>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"  integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="  crossorigin="anonymous"  referrerpolicy="no-referrer"/>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <title>PiggyVest Clone</title>    
+    </head>
+    <body class="w-[1250px] mx-auto font-sans relative">
+        <header class="sm:hidden; xl:w-[100vw] py-5 flex items-center gap-88 z-30 mx-auto sticky top-0 bg-white/70">
+            <div class="flex items-center gap-12">
+                <div class="flex items-center">
+                    <img src="Images/logo.svg" alt="" class="w-43">
+                </div>
+                <div class=" flex ">
+                    <nav class="flex items-center gap-7 text-[#122231] font-semibold">
+                        <p class="flex items-center gap-0.5">
+                            <span class="">
+                                Save
+                            </span>
+                            <img src="Images/icons8-down-30.png" alt="" class="w-4 h-4.5 pt-1 ">
+                        </p>
+                        <p class="">
+                            Invest
+                        </p>
+                        <p class="">
+                            Stories
+                        </p>
+                        <p class="">
+                            FAQs
+                        </p>
+                        <p class="flex items-center gap-0.5">
+                            <span class="">
+                                Resources
+                            </span>
+                            <img src="Images/icons8-down-30.png" alt="" class="w-4 h-4.5 pt-1">
+                        </p>
+                    </nav>
+                </div>
             </div>
-            <div class="space-x-2 font-semibold">
-                <button class="bg-black text-white rounded-xl p-3 px-6">
+            <div class="flex gap-2">
+                <button class="bg-[#0C1825] text-white py-4 px-6 rounded-xl font-semibold">
                     Create free account
                 </button>
-                <button class="border p-3 px-6 rounded-xl">
+                <button class="border border-solid py-2 px-6 rounded-xl">
                     Sign in
                 </button>
             </div>
+        </header>
+        <div class="sticky z-10 shadow-sm bg-gray-600 w-full">
+
         </div>
-    </header>
-    <div class="w-full mt-40">
-        <div class="w-[1250px] mx-auto">
-            <div class="flex gap-30">
-                <h1 class="text-6xl font-bold relative w-2/3">
-                    The better way
-                    <div class="inline">
-                        <img src="Images/round-ani.svg" alt="" class="inline w-10 animate-spin -ms-2 mb-8 ">
-                    </div>
-                    
-                     to save and invest.
-                </h1>
-                <div class="">
-                    <p class="">
-                        Piggyvest helps over a million customers achieve their financial goals by helping them save and invest with time.
-                    </p>
-                    <div class="flex gap-5 font-semibold">
-                        <button class="bg-blue-800 text-white p-3 px-4 flex rounded-xl gap-2 shadow">
-                            <img src="Images/whiteAppleLogo.svg" alt="" class="w-5">
-                            <span class="">
-                                Get on iPhone
-                            </span>
-                        </button>
-                        <button class="bg-white p-3 px-6 flex rounded-xl gap-2 shadow">
-                            <img src="Images/google-icon.svg" alt="" class="w-5">
-                            <span class="">
-                                Get on Android
-                            </span>
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div class="relative mt-20">
-                <img src="Images/headerBGhome-9c6bf21c25fa09992d4dffc8395557b0.avif" alt="" class="">
-                <img src="Images/cardOne.png" alt="" class="">
-                <img src="Images/cardTwo.png" alt="" class="">
-                <img src="Images/CardThree.png" alt="" class="">
-            </div>
+        <div class="relative z-20">
+
         </div>
-    </div>
-</body>
+        <main class="bg-blue-500 relative h-[200vh] w-full"></main>
+    </body>
 </html>
